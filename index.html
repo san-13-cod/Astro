@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="hi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>श्री गोविंद ज्योतिष</title>
+    <style>
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        background: #f4f1ea;
+        color: #333;
+        line-height: 1.6;
+      }
+      a {
+        color: #b0846f;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      h4 {
+        cursor: pointer;
+      }
+      .container {
+        width: 90%;
+        max-width: 1100px;
+        margin: auto;
+        overflow: hidden;
+        padding: 0 20px;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #5b4636;
+        padding: 15px 40px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+      }
+      header h1 {
+        margin: 0;
+        font-size: 1.7rem;
+        color: #f4f1ea;
+        letter-spacing: 3px;
+        border-bottom: 3px solid #b0846f;
+        display: inline-block;
+        padding-bottom: 5px;
+        font-weight: 700;
+        font-family: "Georgia", serif;
+      }
+      header p {
+        margin: 0;
+        color: #d6c5b2;
+        font-style: italic;
+        font-size: 1rem;
+        font-weight: 400;
+        font-family: "Trebuchet MS", sans-serif;
+        letter-spacing: 1px;
+      }
+      #hero {
+        display: flex;
+        flex-wrap: wrap;
+        background: #fff9f0;
+        padding: 60px 40px;
+        align-items: center;
+        gap: 40px;
+        margin-top: 2rem;
+        margin-bottom: 40px;
+        border-radius: 12px;
+        box-shadow: 0 0 25px rgba(91, 70, 54, 0.1);
+        max-width: 1100px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      #hero-text {
+        flex: 1 1 400px;
+        color: #5b4636;
+      }
+      #hero-text h2 {
+        font-size: 3.2rem;
+        margin-bottom: 20px;
+        font-family: "Georgia", serif;
+        font-weight: 700;
+        line-height: 1.1;
+      }
+      #hero-text p {
+        font-size: 1.25rem;
+        max-width: 450px;
+        margin-bottom: 30px;
+        font-weight: 500;
+      }
+      #hero-text a {
+        display: inline-block;
+        background-color: #b0846f;
+        color: #fff;
+        padding: 14px 28px;
+        border-radius: 25px;
+        font-weight: 600;
+        box-shadow: 0 4px 10px rgba(176, 132, 111, 0.5);
+        transition: background-color 0.3s ease;
+        text-decoration: none;
+        font-size: 1.1rem;
+      }
+      #hero-text a:hover {
+        background-color: #8b6e54;
+      }
+      #hero-image {
+        flex: 1 1 400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      #hero-image img {
+        max-width: 100%;
+        border-radius: 15px;
+        box-shadow: 0 0 25px rgba(91, 70, 54, 0.15);
+        object-fit: cover;
+        max-height: 400px;
+      }
+      #about {
+        background: #fff;
+        padding: 40px 0;
+        margin-bottom: 40px;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(91, 70, 54, 0.15);
+      }
+      #about h3 {
+        text-align: center;
+        color: #5b4636;
+        margin-bottom: 20px;
+      }
+      #about p {
+        max-width: 750px;
+        margin: auto;
+        font-size: 1.1rem;
+      }
+      #services {
+        padding: 40px 0;
+        background: #e7dfd1;
+        border-radius: 10px;
+        margin-bottom: 40px;
+      }
+      #services h3 {
+        text-align: center;
+        color: #5b4636;
+        margin-bottom: 30px;
+      }
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        max-width: 1000px;
+        margin: auto;
+      }
+      .service {
+        background: #fff;
+        border-radius: 10px;
+        text-align: center;
+        padding: 20px;
+        box-shadow: 0 0 12px rgba(91, 70, 54, 0.2);
+        transition: transform 0.3s ease;
+      }
+      .service:hover {
+        transform: translateY(-10px);
+      }
+      .service h4 {
+        margin-bottom: 15px;
+        color: #5b4636;
+      }
+      .service p {
+        color: #6c584c;
+      }
+      #contact-details {
+        background: #e7dfd1;
+        max-width: 500px;
+        margin: 60px auto 80px;
+        padding: 40px 30px;
+        border-radius: 12px;
+        box-shadow: 0 0 20px rgba(91, 70, 54, 0.3);
+        text-align: center;
+        color: #5b4636;
+        font-size: 1.2rem;
+        line-height: 1.8;
+      }
+      #contact-details h3 {
+        margin-bottom: 25px;
+        font-size: 2rem;
+      }
+      #contact-details p {
+        margin: 12px 0;
+        font-weight: 600;
+      }
+      footer {
+        text-align: center;
+        padding: 20px 0;
+        background: #5b4636;
+        color: #f4f1ea;
+        font-size: 0.9rem;
+      }
+      @media (max-width: 900px) {
+        #hero {
+          flex-direction: column;
+          padding: 40px 20px;
+        }
+        #hero-text,
+        #hero-image {
+          flex: 1 1 100%;
+        }
+        #hero-text h2 {
+          font-size: 2.4rem;
+        }
+      }
+      @media (max-width: 600px) {
+        header {
+          flex-direction: column;
+          gap: 8px;
+          padding: 20px;
+        }
+        header p {
+          font-size: 0.9rem;
+        }
+        #hero-text h2 {
+          font-size: 1.8rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>श्री गोविंद ज्योतिष</h1>
+      <p>सितारों के माध्यम से आपका मार्गदर्शन</p>
+    </header>
+
+    <section id="hero">
+      <div id="hero-text">
+        <h2>श्री गोविंद ज्योतिष</h2>
+        <p>
+          प्राचीन ज्ञान और आधुनिक ज्योतिषीय दृष्टिकोणों के माध्यम से अपने जीवन
+          की यात्रा के लिए स्पष्टता और मार्गदर्शन प्राप्त करें।
+        </p>
+        <a href="#contact-details">संपर्क करें</a>
+      </div>
+      <div id="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=80"
+          alt="ज्योतिष रहस्य"
+        />
+      </div>
+    </section>
+
+    <section id="about" class="container">
+      <h3>ज्योतिषी के बारे में</h3>
+      <p>
+        मैं व्यक्तिगत कुंडली पढ़ाई, मिलान तथा आध्यात्मिक मार्गदर्शन प्रदान करता
+        हूँ जो प्राचीन वैदिक ज्ञान एवं आधुनिक तकनीकों पर आधारित है। अपने
+        ब्रह्मांडीय नक्शे को समझ कर जीवन के निर्णयों में स्पष्टता प्राप्त करें।
+      </p>
+    </section>
+
+    <section id="services">
+      <h3>सेवाएँ</h3>
+      <div class="services-grid">
+        <div class="service">
+          <h4>मांगलिक दोष निवारण</h4>
+        </div>
+        <div class="service">
+          <h4>पितृ दोष निवारण</h4>
+        </div>
+        <div class="service">
+          <h4>विवाह मिलान और अनुकूलता</h4>
+        </div>
+        <div class="service">
+          <h4>जन्म कुंडली विश्लेषण</h4>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact-details">
+      <h3>संपर्क करें</h3>
+      <p>
+        ईमेल:
+        <a href="mailto:abhisheksharmaastro123@gmail.com"
+          >abhisheksharmaastro123@gmail.com</a
+        >
+      </p>
+      <p>मोबाइल: <a href="tel:+919799781281">+91 9799781281</a></p>
+    </section>
+
+    <footer>संपर्क करें।</footer>
+  </body>
+</html>
